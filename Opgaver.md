@@ -12,4 +12,8 @@ Hvad er..
 * Design Pattern
 * Variable, med eksempel   
 * Objekt, med eksempel   
-* Post, Get, Put, Delete. Hvad og med eksempel   
+* Post, Get, Put, Delete. Hvad og med eksempel  
+* [Route]
+* Class
+* Task
+* Interface. Abstract type.
