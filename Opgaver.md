@@ -4,3 +4,12 @@ Lav 4 metoder der indholder CRUD(Create, Read, Update, Delete)
 Lav en array
 
 4 Buttons
+
+## Definitioner
+Hvad er.. 
+* Localstorage
+* DI(Dependency Injection)
+* Design Pattern
+* Variable, med eksempel   
+* Objekt, med eksempel   
+* Post, Get, Put, Delete. Hvad og med eksempel   
