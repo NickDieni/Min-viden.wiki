@@ -10,10 +10,15 @@ Hvad er..
 * Localstorage
 * DI(Dependency Injection)
 * Design Pattern
-* Variable, med eksempel   
+* Variable, med eksempel = En data type der har et navn som kan blive brugt og ændret ved. 
+`C#
+int tal = 10;
+string navn = "Palle";
+boolean vandt = false;
+`  
 * Objekt, med eksempel   
 * Post, Get, Put, Delete. Hvad og med eksempel  
 * [Route]
 * Class
 * Task
-* Interface. Abstract type.
+* Interface = Abstract type.
